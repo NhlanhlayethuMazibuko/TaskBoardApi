@@ -25,8 +25,8 @@ public class TasksController(AppDbContext db) : ControllerBase
         if (status is not null) query = query.Where(t => t.Status == status);
         if (!string.IsNullOrWhiteSpace(owner))
         {
-            var wanted = owner.Trim().ToLower();
-            query = query.Where(t => t.Owner != null && t.Owner.ToLower() == wanted);
+            var ownerFilter = owner.Trim().ToLower();
+            query = query.Where(t => t.Owner != null && t.Owner.ToLower() == ownerFilter);
         }
 
         var tasks = await query.OrderBy(t => t.Id).ToListAsync();
