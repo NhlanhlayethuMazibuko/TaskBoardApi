@@ -8,7 +8,7 @@ I mainly built this to learn how to write a proper API in .NET (status codes, va
 
 ## How to run it
 
-You need the .NET 10 SDK installed.
+You need the .NET 10 SDK installed
 
 ```bash
 dotnet run --project src/TaskBoard.Api
