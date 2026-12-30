@@ -55,3 +55,10 @@ DELETE  /api/tasks/{id}
 - How to set up a Web API project and organise it with separate test projects
 - Returning the right status codes (201, 204, 400, 404)
 - Writing integration tests, which was harder than I expected but really useful
+
+## Screenshots
+
+**Swagger page listing the API endpoints**
+
+![Swagger page listing the API endpoints](screenshots/swagger.png)
+
